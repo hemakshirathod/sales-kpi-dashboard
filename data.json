@@ -1,0 +1,83 @@
+{
+  "kpis": {
+    "totalRevenue": 1560000,
+    "totalProfit": 412000,
+    "totalOrders": 5280,
+    "totalCustomers": 1840
+  },
+
+  "monthlySales": [
+    { "month": "Jan", "sales": 120000, "profit": 28000 },
+    { "month": "Feb", "sales": 145000, "profit": 35000 },
+    { "month": "Mar", "sales": 170000, "profit": 42000 },
+    { "month": "Apr", "sales": 210000, "profit": 58000 },
+    { "month": "May", "sales": 260000, "profit": 72000 },
+    { "month": "Jun", "sales": 300000, "profit": 90000 },
+    { "month": "Jul", "sales": 280000, "profit": 85000 },
+    { "month": "Aug", "sales": 320000, "profit": 98000 },
+    { "month": "Sep", "sales": 295000, "profit": 87000 },
+    { "month": "Oct", "sales": 340000, "profit": 110000 },
+    { "month": "Nov", "sales": 390000, "profit": 125000 },
+    { "month": "Dec", "sales": 450000, "profit": 145000 }
+  ],
+
+  "regionSales": [
+    { "region": "North", "sales": 32 },
+    { "region": "South", "sales": 24 },
+    { "region": "East", "sales": 18 },
+    { "region": "West", "sales": 26 }
+  ],
+
+  "categorySales": [
+    { "category": "Electronics", "sales": 540000 },
+    { "category": "Furniture", "sales": 320000 },
+    { "category": "Fashion", "sales": 280000 },
+    { "category": "Accessories", "sales": 190000 },
+    { "category": "Groceries", "sales": 230000 }
+  ],
+
+  "topProducts": [
+    {
+      "product": "MacBook Pro",
+      "category": "Electronics",
+      "sales": 185000,
+      "profit": 62000,
+      "orders": 210
+    },
+    {
+      "product": "iPhone 15",
+      "category": "Electronics",
+      "sales": 240000,
+      "profit": 78000,
+      "orders": 340
+    },
+    {
+      "product": "Gaming Chair",
+      "category": "Furniture",
+      "sales": 92000,
+      "profit": 21000,
+      "orders": 165
+    },
+    {
+      "product": "Bluetooth Headphones",
+      "category": "Accessories",
+      "sales": 76000,
+      "profit": 18500,
+      "orders": 290
+    },
+    {
+      "product": "Smart Watch",
+      "category": "Electronics",
+      "sales": 125000,
+      "profit": 35000,
+      "orders": 240
+    },
+    {
+      "product": "Sneakers",
+      "category": "Fashion",
+      "sales": 98000,
+      "profit": 27000,
+      "orders": 310
+    }
+  ]
+}
